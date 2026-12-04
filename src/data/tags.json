@@ -14,6 +14,7 @@
   { "id": "generator", "name": "Generator" },
   { "id": "converter", "name": "Converter" },
   { "id": "game-design", "name": "Game Design" },
+  { "id": "world-design", "name": "World Design" },
   { "id": "scripts", "name": "Scripts" },
   { "id": "plan", "name": "Planning" },
   { "id": "map", "name": "Map" },

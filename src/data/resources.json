@@ -1450,5 +1450,203 @@
     "tags": ["open-source","accessibility"],
     "pricing": "free",
     "commercialUse": "yes"
+  },
+  {
+    "id": "vr-locomotion-vault",
+    "name": "VR Locomotion Vault",
+    "url": "https://locomotionvault.github.io/",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-a-week-exercise",
+    "name": "Game a Week Exercise",
+    "url": "https://docs.google.com/document/d/1JNLojNIQNwn80043PUJ7ZyYXOjtAI4XHJibvtpe7El4/edit",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "scroll-back",
+    "name": "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers",
+    "url": "https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers",
+    "description": "This post discusses the background and evolution of camera use in 2D games. It provides numerous examples from the classic coin-ops to contemporary indie games, and offers techniques, terminology and practical solutions applicable in your own game.",
+    "category": "learning",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "dark-pattern-games",
+    "name": "Dark Pattern Games",
+    "url": "https://www.darkpattern.games/",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "riot-game-design-curriculum",
+    "name": "Riot Game Design Curriculum",
+    "url": "https://www.riotgames.com/en/urf-academy/curriculum-guide",
+    "description": "Entry-level course that teaches high school students the fundamental elements of game design using a framework and interactive workshops created by our own game designers.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design", "beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-design-resources-tychobolt",
+    "name": "Game Design Resources",
+    "url": "https://docs.google.com/spreadsheets/d/1QhFyPfYSjHv7PjibGrslF3mNW_CIDXWv9o-iQgLbu1o/edit?gid=1632070911#gid=1632070911",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "board-game-design-lab",
+    "name": "Board Game Design Lab",
+    "url": "https://boardgamedesignlab.com/",
+    "description": "The Board Game Design Lab is a community built on one central purpose: To help you design great games that people love.",
+    "category": "learning",
+    "type": "community",
+    "tags": ["game-design"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "level-design-book",
+    "name": "Level Design Book",
+    "url": "https://book.leveldesignbook.com/",
+    "description": "Gathers level design knowledge for 3D video games in an approachable, up-to-date, and critical way.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "nonviolent-game-design-patterns",
+    "name": "Non-violent Game Design Patterns",
+    "url": "https://pwlittell.com/share/nonviolent_game_patterns.pdf",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "boghogs-bullet-hell-shmup-101",
+    "name": "Boghog's Bullet Hell Shmup 101",
+    "url": "https://shmups.wiki/library/Boghog%27s_bullet_hell_shmup_101",
+    "description": "This is the wiki version of this doc. This doc covers the fundamental aspects of designing a bullet hell (danmaku) shmup.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "wow-boss-design-postmortems",
+    "name": "World of Warcraft Boss Design Postmortems",
+    "url": "https://gamedesignskills.com/game-design/post-mortems/",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "squidi-300-mechanics",
+    "name": "Squidi's 300 Game Mechanic Designs",
+    "url": "https://www.squidi.net/three/",
+    "description": "This is my attempt to document three hundred different gameplay concepts of my own creation. ",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "laws-of-online-world-design",
+    "name": "The Laws of Online World Design",
+    "url": "https://www.raphkoster.com/games/laws-of-online-world-design/the-laws-of-online-world-design/",
+    "description": "These are taken from both experience and from the writings of others. ",
+    "type": "website",
+    "tags": ["game-design","world-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "100-game-design-tips",
+    "name": "100 Game Design Tips and Tricks",
+    "url": "https://archive.org/details/100-design-tips-and-tricks",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-dev-essentials",
+    "name": "Game Dev Essentials",
+    "url": "https://gamedevessentials.com/",
+    "description": "Game Dev Essentials is a community for developers who care about doing things right.",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "game-design-skills",
+    "name": "Game Design Skills",
+    "url": "https://gamedesignskills.com/",
+    "description": "Tthe all-encompassing game design textbook.",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "level-design-compendium",
+    "name": "Level Design Compendium",
+    "url": "https://trello.com/b/AM3ZOmAd/level-design-compendium",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "puzzle-level-idea-strategies",
+    "name": "Puzzle Level Idea Strategies",
+    "url": "https://cwpat.me/misc/puzzle-level-idea-strategies/",
+    "description": "This is a list of strategies for coming up with more levels for a puzzle game.",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "self-taught-level-design",
+    "name": "Self-taught Level Design",
+    "url": "https://destiny-trunk-49c.notion.site/Self-taught-Level-Design-0fe47f8cb4014725bda4f135f933c33d",
+    "description": "Collection of essential materials for Self-taught Level Design accompanied by a 15-page long guide with additional context and tips.",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-mechanics-compendium",
+    "name": "Game Mechanics Compendium",
+    "url": "https://www.rogerboesch.com/game-mechanics/",
+    "description": "The building blocks of play, sorted into categories. Each entry says what the mechanic does and names games that made it famous, with retro examples first wherever one exists.",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
   }
 ]

@@ -13,7 +13,7 @@
   - [x] UI/UX Learning
   - [x] Accessability
   - [x] Game Design Tools
-  - [ ] Game Design Learning
+  - [x] Game Design Learning
   - [ ] Game Writing Narrative Design
   - [ ] Programming Libraries and Tools
   - [ ] Programmer Learning
