@@ -14,7 +14,7 @@
   - [x] Accessability
   - [x] Game Design Tools
   - [x] Game Design Learning
-  - [ ] Game Writing Narrative Design
+  - [x] Game Writing Narrative Design
   - [ ] Programming Libraries and Tools
   - [ ] Programmer Learning
   - [ ] Web Game Development

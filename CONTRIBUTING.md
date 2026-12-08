@@ -18,7 +18,7 @@ Use this template for a valid item entry. Keep `category`, `type`, `pricing`, an
   "type": "",
   "tags": [],
   "pricing": "",
-  "commercialUse": "yes"
+  "commercialUse": ""
 }
 ```
 

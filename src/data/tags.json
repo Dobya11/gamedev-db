@@ -15,15 +15,17 @@
   { "id": "converter", "name": "Converter" },
   { "id": "game-design", "name": "Game Design" },
   { "id": "world-design", "name": "World Design" },
+  { "id": "level-design", "name": "Level Design" },
   { "id": "scripts", "name": "Scripts" },
   { "id": "plan", "name": "Planning" },
   { "id": "map", "name": "Map" },
   { "id": "fonts", "name": "Fonts" },
   { "id": "icons", "name": "Icons" },
   { "id": "voxel", "name": "Voxel" },
-  { "id": "animations", "name": "Animations" },
+  { "id": "animation", "name": "Animation" },
   { "id": "unity", "name": "Unity" },
   { "id": "godot", "name": "Godot" },
+  { "id": "vr", "name": "VR" },
   { "id": "webdev", "name": "WebDev" },
   { "id": "accessibility", "name": "Accessibility" }
 ]

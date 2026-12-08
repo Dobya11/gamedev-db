@@ -14,7 +14,7 @@
       "music",
       "textures",
       "fonts",
-      "animations"
+      "animation"
     ],
     "pricing": "free",
     "commercialUse": "yes",
@@ -35,7 +35,7 @@
       "textures",
       "fonts",
       "voxel",
-      "animations"
+      "animation"
     ],
     "pricing": "free",
     "commercialUse": "varies"
@@ -52,7 +52,7 @@
       "2d",
       "3d",
       "open-source",
-      "animations",
+      "animation",
       "godot"
     ],
     "pricing": "free",
@@ -87,7 +87,7 @@
       "music",
       "textures",
       "voxel",
-      "animations"
+      "animation"
     ],
     "pricing": "varies",
     "commercialUse": "varies",
@@ -99,7 +99,7 @@
     "url": "https://unity.com/",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "animations", "pixel-art", "unity"],
+    "tags": ["2d", "3d", "animation", "pixel-art", "unity"],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -109,7 +109,7 @@
     "url": "https://www.unrealengine.com/",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "animations"],
+    "tags": ["2d", "3d", "animation"],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -132,7 +132,7 @@
     "description": "Small, fast, open source JavaScript game engine.",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "open-source", "indie", "animations"],
+    "tags": ["2d", "3d", "open-source", "indie", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -143,7 +143,7 @@
     "description": "A li'l game engine for Playdate.",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "open-source", "indie", "animations"],
+    "tags": ["2d", "open-source", "indie", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -228,7 +228,7 @@
       "textures",
       "pixel-art",
       "scripts",
-      "animations",
+      "animation",
       "unity"
     ],
     "pricing": "varies",
@@ -249,7 +249,7 @@
       "sounds",
       "textures",
       "pixel-art",
-      "animations",
+      "animation",
       "godot"
     ],
     "pricing": "free",
@@ -332,7 +332,7 @@
     "commercialUse": "yes"
   },
   {
-    "id": "chipTone",
+    "id": "chiptone",
     "name": "ChipTone",
     "url": "https://sfbgames.itch.io/chiptone",
     "description": "Free tool for generating sound effects, mainly for games but they could be used for anything you like.",
@@ -575,7 +575,7 @@
     "description": "Quality assets for everyone.",
     "category": "assets",
     "type": "library",
-    "tags": ["2d", "3d", "animations"],
+    "tags": ["2d", "3d", "animation"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -630,7 +630,7 @@
     "description": "Offers high-quality premium and free 2D-game assets for your project.",
     "category": "assets",
     "type": "author",
-    "tags": ["2d", "pixel-art", "icons", "animations"],
+    "tags": ["2d", "pixel-art", "icons", "animation"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -652,7 +652,7 @@
     "description": "",
     "category": "assets",
     "type": "author",
-    "tags": ["3d", "low-poly", "animations", "low-poly"],
+    "tags": ["3d", "animation", "low-poly"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -663,7 +663,7 @@
     "description": "A set of free to use blockout textures to make level prototypes.",
     "category": "assets",
     "type": "marketplace",
-    "tags": ["3d", "low-poly", "animations"],
+    "tags": ["3d", "low-poly", "animation"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -740,7 +740,7 @@
     "description": "Freelancer Pixel Artist and available for short or long term commissions.",
     "category": "assets",
     "type": "author",
-    "tags": ["2d", "pixel-art", "animations"],
+    "tags": ["2d", "pixel-art", "animation"],
     "pricing": "varies",
     "commercialUse": "attribution"
   },
@@ -750,6 +750,7 @@
     "url": "https://www.reddit.com/r/gameassets/",
     "description": "Find and share free game assets including 2D sprites, 3D models, audio, code and more!",
     "category": "community",
+    "type":"subreddit",
     "tags": ["indie"],
     "featured": true
   },
@@ -771,7 +772,7 @@
     "url": "https://lospec.com",
     "description": "A home for digitally restrictive art.",
     "category": "community",
-    "type": "community",
+    "type": "website",
     "tags": ["2d", "pixel-art"]
   },
   {
@@ -803,7 +804,7 @@
     "description": "A community project coordinated by the Blender Foundation, primarily funded by donations.",
     "category": "tech",
     "type": "tool",
-    "tags": ["2d", "3d", "editor", "open-source", "animations"],
+    "tags": ["2d", "3d", "editor", "open-source", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -843,7 +844,7 @@
       "2d",
       "low-poly",
       "pixel-art",
-      "animations"
+      "animation"
     ],
     "pricing": "free",
     "commercialUse": "yes"
@@ -910,7 +911,7 @@
     "description": "3D animation library and auto-rigging tool for web and game engines.",
     "category": "tech",
     "type": "tool",
-    "tags": ["3d", "editor", "open-source", "animations"],
+    "tags": ["3d", "editor", "open-source", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -921,7 +922,7 @@
     "description": "All-in-one animation solution",
     "category": "tech",
     "type": "tool",
-    "tags": ["2d", "editor", "animations"],
+    "tags": ["2d", "editor", "animation"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -943,7 +944,7 @@
     "description": "A 2D animation software featuring vector drawing, character rigging, bone systems, and timeline-based animation.",
     "category": "tech",
     "type": "tool",
-    "tags": ["2d", "editor", "animations"],
+    "tags": ["2d", "editor", "animation"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -1030,7 +1031,7 @@
     "description": "",
     "category": "tech",
     "type": "tool",
-    "tags": ["3d", "editor", "animations"],
+    "tags": ["3d", "editor", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1041,7 +1042,7 @@
     "description": "Animate 3D characters for games, film, and more.",
     "category": "tech",
     "type": "tool",
-    "tags": ["3d", "generator", "animations"],
+    "tags": ["3d", "generator", "animation"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1193,6 +1194,7 @@
     "url": "https://www.reddit.com/r/aseprite/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["pixel-art"]
   },
   {
@@ -1201,6 +1203,7 @@
     "url": "https://www.reddit.com/r/Blockbench/",
     "description": "Official subreddit for Blockbench, a low-poly 3D model editor!",
     "category": "community",
+     "type":"subreddit",
     "tags": ["pixel-art", "low-poly", "3d"]
   },
   {
@@ -1209,6 +1212,7 @@
     "url": "https://www.reddit.com/r/unrealengine/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["2d", "3d"]
   },
   {
@@ -1217,6 +1221,7 @@
     "url": "https://www.reddit.com/r/gameenginedevs/",
     "description": "This subreddit is all about game engines!",
     "category": "community",
+     "type":"subreddit",
     "tags": ["indie"]
   },
   {
@@ -1225,6 +1230,7 @@
     "url": "https://www.reddit.com/r/gamedev/",
     "description": "The subreddit covers various game development aspects, including programming, design, writing, art, game jams, postmortems, and marketing. ",
     "category": "community",
+     "type":"subreddit",
     "tags": []
   },
   {
@@ -1233,6 +1239,7 @@
     "url": "https://www.reddit.com/r/godot/",
     "description": "The official subreddit for the Godot Engine.",
     "category": "community",
+     "type":"subreddit",
     "tags": ["2d", "3d", "godot"]
   },
   {
@@ -1241,6 +1248,7 @@
     "url": "https://www.reddit.com/r/itchio/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["2d", "3d", "indie"]
   },
   {
@@ -1249,6 +1257,7 @@
     "url": "https://www.reddit.com/r/SoloDevelopment/",
     "description": "A community for solo developers to share, learn, and support each other.",
     "category": "community",
+     "type":"subreddit",
     "tags": ["2d", "pixel-art", "indie"]
   },
   {
@@ -1257,6 +1266,7 @@
     "url": "https://www.reddit.com/r/unity/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["unity"]
   },
   {
@@ -1265,6 +1275,7 @@
     "url": "https://www.reddit.com/r/Unity3D/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["unity", "3d"]
   },
   {
@@ -1273,14 +1284,16 @@
     "url": "https://www.reddit.com/r/Unity2D/",
     "description": "",
     "category": "community",
+     "type":"subreddit",
     "tags": ["unity", "2d"]
   },
   {
-    "id": "r-unity_tutorials",
+    "id": "r-unitytutorials",
     "name": "r/unity_tutorials",
     "url": "https://www.reddit.com/r/unity_tutorials/",
     "description": "Tutorials for the Unity game engine!",
     "category": "community",
+     "type":"subreddit",
     "tags": ["unity"]
   },
   {
@@ -1289,6 +1302,7 @@
     "url": "https://www.reddit.com/r/UnityHelp/",
     "description": "A place for Unity experts and learners to help one another!",
     "category": "community",
+     "type":"subreddit",
     "tags": ["unity"]
   },
   {
@@ -1297,6 +1311,7 @@
     "url": "https://www.reddit.com/r/blender/",
     "description": "A home for the Blender community on Reddit. ",
     "category": "community",
+     "type":"subreddit",
     "tags": ["3d"]
   },
   {
@@ -1437,7 +1452,7 @@
     "url": "https://www.adhdingames.com/",
     "description": "Helping those working in the Video Games Industry to understand and accommodate ADHD in themselves, their peers, and their employees.",
     "category": "community",
-    "type": "community",
+    "type": "website",    
     "tags": ["accessibility"]
   },
   {
@@ -1477,6 +1492,7 @@
     "url": "https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers",
     "description": "This post discusses the background and evolution of camera use in 2D games. It provides numerous examples from the classic coin-ops to contemporary indie games, and offers techniques, terminology and practical solutions applicable in your own game.",
     "category": "learning",
+    "type": "post",
     "tags": ["game-design"],
     "pricing": "free"
   },
@@ -1516,7 +1532,7 @@
     "url": "https://boardgamedesignlab.com/",
     "description": "The Board Game Design Lab is a community built on one central purpose: To help you design great games that people love.",
     "category": "learning",
-    "type": "community",
+    "type": "website",
     "tags": ["game-design"],
     "pricing": "freemium"
   },
@@ -1575,6 +1591,7 @@
     "name": "The Laws of Online World Design",
     "url": "https://www.raphkoster.com/games/laws-of-online-world-design/the-laws-of-online-world-design/",
     "description": "These are taken from both experience and from the writings of others. ",
+    "category":"learning",
     "type": "website",
     "tags": ["game-design","world-design"],
     "pricing": "free"
@@ -1648,5 +1665,66 @@
     "type": "library",
     "tags": ["game-design"],
     "pricing": "free"
+  },
+  {
+    "id": "game-writing-narrative-design-megadoc",
+    "name": "Game Writing & Narrative Design Resource List",
+    "url": "https://docs.google.com/document/d/1OvmeyIUkOIJ8Ekdlr2z4QXf7ES3kNe3eERO9t2breXU/",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-writing-guide",
+    "name": "Game Writing Guide",
+    "url": "https://medium.com/game-writing-guide",
+    "description": "Resources & Guides for small devs and new writers.",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "greg-buchanan-game-writer-guide",
+    "name": "How to Become a Professional Game Writer",
+    "url": "https://web.archive.org/web/20231223031140/https://www.writinginteractive.com/breakingin",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "writing-the-other",
+    "name": "Writing the Other",
+    "url": "https://writingtheother.com/",
+    "description": "Learn to write characters very different from you sensitively and convincingly.",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "brandon-sanderson-writing-advice",
+    "name": "General Advice for New Writers",
+    "url": "https://faq.brandonsanderson.com/knowledge-base/general-advice-for-new-writers/",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design", "beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "storytelling-megadoc-fictioner",
+    "name": "The Storytelling Megadoc",
+    "url": "https://thefictionercom.wordpress.com/2023/08/05/storytelling-megadoc/",
+    "description": "I wanted to create a centralized database of practical methods for myself and others to use.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
   }
+
 ]
