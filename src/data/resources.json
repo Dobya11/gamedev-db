@@ -1724,7 +1724,8 @@
     "type": "documentation",
     "tags": ["game-design"],
     "pricing": "free"
-  },{
+  },
+  {
     "id": "yuka",
     "name": "Yuka",
     "url": "https://mugen87.github.io/yuka/",
@@ -1841,7 +1842,7 @@
     "description": "",
     "category": "tech",
     "type": "platform",
-    "tags": ["scripts", "indie","open-source"],
+    "tags": ["scripts", "indie", "open-source"],
     "pricing": "freemium",
     "commercialUse": "varies"
   },
@@ -1983,7 +1984,7 @@
     "description": "",
     "category": "tech",
     "type": "library",
-    "tags": ["3d", "physics","open-source"],
+    "tags": ["3d", "physics", "open-source"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1994,7 +1995,7 @@
     "description": "",
     "category": "tech",
     "type": "library",
-    "tags": ["3d", "physics","open-source"],
+    "tags": ["3d", "physics", "open-source"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -2016,7 +2017,7 @@
     "description": "Free and open source distributed version control system.",
     "category": "tech",
     "type": "tool",
-    "tags": ["open-source","version-control"],
+    "tags": ["open-source", "version-control"],
     "pricing": "free",
     "commercialUse": "yes"
   }
