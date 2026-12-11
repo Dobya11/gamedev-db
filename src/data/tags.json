@@ -27,5 +27,11 @@
   { "id": "godot", "name": "Godot" },
   { "id": "vr", "name": "VR" },
   { "id": "webdev", "name": "WebDev" },
-  { "id": "accessibility", "name": "Accessibility" }
+  { "id": "accessibility", "name": "Accessibility" },
+  { "id": "ui-ux", "name": "UI/UX" },
+  { "id": "physics", "name": "Physics" },
+  { "id": "networking", "name": "Networking" },
+  { "id": "profiling", "name": "Profiling" },
+  { "id": "debugging", "name": "Debugging" },
+  { "id": "version-control", "name": "Version control" }
 ]

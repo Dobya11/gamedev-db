@@ -55,7 +55,9 @@ function ResourceCard({ resource }: ResourceCardProps) {
       if (url.hostname === "github.com" || url.hostname === "www.github.com") {
         const owner = url.pathname.split("/").filter(Boolean)[0];
         if (owner) {
-          candidates.push(`https://github.com/${encodeURIComponent(owner)}.png?size=128`);
+          candidates.push(
+            `https://github.com/${encodeURIComponent(owner)}.png?size=128`,
+          );
         }
       }
 
@@ -99,12 +101,16 @@ function ResourceCard({ resource }: ResourceCardProps) {
           }
           return response.json();
         })
-        .then((payload: { data?: { icon_img?: string; community_icon?: string } }) => {
-          const icon = payload.data?.icon_img || payload.data?.community_icon;
-          if (icon) {
-            setAccountIcon(icon.replaceAll("&amp;", "&"));
-          }
-        })
+        .then(
+          (payload: {
+            data?: { icon_img?: string; community_icon?: string };
+          }) => {
+            const icon = payload.data?.icon_img || payload.data?.community_icon;
+            if (icon) {
+              setAccountIcon(icon.replaceAll("&amp;", "&"));
+            }
+          },
+        )
         .catch(() => undefined);
 
       return () => controller.abort();

@@ -750,7 +750,7 @@
     "url": "https://www.reddit.com/r/gameassets/",
     "description": "Find and share free game assets including 2D sprites, 3D models, audio, code and more!",
     "category": "community",
-    "type":"subreddit",
+    "type": "subreddit",
     "tags": ["indie"],
     "featured": true
   },
@@ -1194,7 +1194,7 @@
     "url": "https://www.reddit.com/r/aseprite/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["pixel-art"]
   },
   {
@@ -1203,7 +1203,7 @@
     "url": "https://www.reddit.com/r/Blockbench/",
     "description": "Official subreddit for Blockbench, a low-poly 3D model editor!",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["pixel-art", "low-poly", "3d"]
   },
   {
@@ -1212,7 +1212,7 @@
     "url": "https://www.reddit.com/r/unrealengine/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["2d", "3d"]
   },
   {
@@ -1221,7 +1221,7 @@
     "url": "https://www.reddit.com/r/gameenginedevs/",
     "description": "This subreddit is all about game engines!",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["indie"]
   },
   {
@@ -1230,7 +1230,7 @@
     "url": "https://www.reddit.com/r/gamedev/",
     "description": "The subreddit covers various game development aspects, including programming, design, writing, art, game jams, postmortems, and marketing. ",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": []
   },
   {
@@ -1239,7 +1239,7 @@
     "url": "https://www.reddit.com/r/godot/",
     "description": "The official subreddit for the Godot Engine.",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["2d", "3d", "godot"]
   },
   {
@@ -1248,7 +1248,7 @@
     "url": "https://www.reddit.com/r/itchio/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["2d", "3d", "indie"]
   },
   {
@@ -1257,7 +1257,7 @@
     "url": "https://www.reddit.com/r/SoloDevelopment/",
     "description": "A community for solo developers to share, learn, and support each other.",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["2d", "pixel-art", "indie"]
   },
   {
@@ -1266,7 +1266,7 @@
     "url": "https://www.reddit.com/r/unity/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["unity"]
   },
   {
@@ -1275,7 +1275,7 @@
     "url": "https://www.reddit.com/r/Unity3D/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["unity", "3d"]
   },
   {
@@ -1284,7 +1284,7 @@
     "url": "https://www.reddit.com/r/Unity2D/",
     "description": "",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["unity", "2d"]
   },
   {
@@ -1293,7 +1293,7 @@
     "url": "https://www.reddit.com/r/unity_tutorials/",
     "description": "Tutorials for the Unity game engine!",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["unity"]
   },
   {
@@ -1302,7 +1302,7 @@
     "url": "https://www.reddit.com/r/UnityHelp/",
     "description": "A place for Unity experts and learners to help one another!",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["unity"]
   },
   {
@@ -1311,7 +1311,7 @@
     "url": "https://www.reddit.com/r/blender/",
     "description": "A home for the Blender community on Reddit. ",
     "category": "community",
-     "type":"subreddit",
+    "type": "subreddit",
     "tags": ["3d"]
   },
   {
@@ -1393,8 +1393,7 @@
     "type": "library",
     "tags": ["game-design"],
     "pricing": "free"
-  }
-  ,
+  },
   {
     "id": "game-accessibility-guidelines",
     "name": "Game Accessibility Guidelines",
@@ -1422,7 +1421,7 @@
     "description": "One-stop solution for detecting color blindness-related issues in games.",
     "category": "tech",
     "type": "tool",
-    "tags": ["open-source", "generator","accessibility"],
+    "tags": ["open-source", "generator", "accessibility"],
     "pricing": "free"
   },
   {
@@ -1442,7 +1441,7 @@
     "description": "A free, open-source way to identify color when color alone isn't enough.",
     "category": "assets",
     "type": "library",
-    "tags": ["open-source", "icons", "fonts","accessibility"],
+    "tags": ["open-source", "icons", "fonts", "accessibility"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1452,7 +1451,7 @@
     "url": "https://www.adhdingames.com/",
     "description": "Helping those working in the Video Games Industry to understand and accommodate ADHD in themselves, their peers, and their employees.",
     "category": "community",
-    "type": "website",    
+    "type": "website",
     "tags": ["accessibility"]
   },
   {
@@ -1462,7 +1461,7 @@
     "description": "A tunable colorblindness solution that improves color-shifting and luminosity to address common colorblind issues relating to color differentiation and visibility in colorblind accessibility settings.",
     "category": "tech",
     "type": "tool",
-    "tags": ["open-source","accessibility"],
+    "tags": ["open-source", "accessibility"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1490,7 +1489,7 @@
     "id": "scroll-back",
     "name": "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers",
     "url": "https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers",
-    "description": "This post discusses the background and evolution of camera use in 2D games. It provides numerous examples from the classic coin-ops to contemporary indie games, and offers techniques, terminology and practical solutions applicable in your own game.",
+    "description": "This post discusses the background and evolution of camera use in 2D games.",
     "category": "learning",
     "type": "post",
     "tags": ["game-design"],
@@ -1591,9 +1590,9 @@
     "name": "The Laws of Online World Design",
     "url": "https://www.raphkoster.com/games/laws-of-online-world-design/the-laws-of-online-world-design/",
     "description": "These are taken from both experience and from the writings of others. ",
-    "category":"learning",
+    "category": "learning",
     "type": "website",
-    "tags": ["game-design","world-design"],
+    "tags": ["game-design", "world-design"],
     "pricing": "free"
   },
   {
@@ -1725,6 +1724,300 @@
     "type": "documentation",
     "tags": ["game-design"],
     "pricing": "free"
+  },{
+    "id": "yuka",
+    "name": "Yuka",
+    "url": "https://mugen87.github.io/yuka/",
+    "description": "JavaScript library for developing Game AI.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["scripts", "3d"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "audion",
+    "name": "Audion",
+    "url": "https://chromewebstore.google.com/detail/audion/cmhomipkklckpomafalojobppmmidlgl",
+    "description": "Web Audio DevTools Extension (graph visualizer).",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["sounds", "editor"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "dear-imgui",
+    "name": "Dear ImGui",
+    "url": "https://github.com/ocornut/imgui",
+    "description": "Bloat-free graphical user interface library for C++.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["editor", "ui-ux"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "fastbuild",
+    "name": "FASTBuild",
+    "url": "https://www.fastbuild.org/",
+    "description": "High performance, open-source build system for Windows, Linux and OS X.",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "nanoid",
+    "name": "Nano ID",
+    "url": "https://github.com/ai/nanoid",
+    "description": "A tiny, secure, URL-friendly, unique string ID generator for JavaScript.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["scripts"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "trystero",
+    "name": "Trystero",
+    "url": "https://trystero.dev/",
+    "description": "Trystero turns any static site into a live multiplayer app.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["scripts", "indie"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "dexie",
+    "name": "Dexie.js",
+    "url": "https://dexie.org/",
+    "description": "",
+    "category": "tech",
+    "type": "library",
+    "tags": ["scripts", "open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "luke-stackwalker",
+    "name": "Luke Stackwalker",
+    "url": "https://lukestackwalker.sourceforge.net/",
+    "description": "",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["editor"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "shader-to-human",
+    "name": "ShaderToHuman",
+    "url": "https://github.com/electronicarts/ShaderToHuman",
+    "description": "A library for debugging shaders.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["open-source", "3d"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "diversion",
+    "name": "Diversion",
+    "url": "https://www.diversion.dev/",
+    "description": "",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["3d"],
+    "pricing": "varies",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "spacetimedb",
+    "name": "SpaceTimeDB",
+    "url": "https://spacetimedb.com/",
+    "description": "",
+    "category": "tech",
+    "type": "platform",
+    "tags": ["scripts", "indie","open-source"],
+    "pricing": "freemium",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "hazel-networking",
+    "name": "Hazel Networking",
+    "url": "https://github.com/willardf/Hazel-Networking",
+    "description": "A low-level networking library for C# providing connection-oriented, message based communication via UDP and RUDP.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["open-source", "scripts"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "rad-game-tools",
+    "name": "RAD Game Tools",
+    "url": "https://www.radgametools.com/",
+    "description": "",
+    "category": "tech",
+    "type": "platform",
+    "tags": ["3d"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "flatland-tools",
+    "name": "Flatland Tools",
+    "url": "https://marketplace.visualstudio.com/items?itemName=three-flatland.fl-tools",
+    "description": "",
+    "category": "tech",
+    "type": "addon",
+    "tags": ["editor", "2d", "textures", "sounds"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "system-informer",
+    "name": "System Informer",
+    "url": "https://systeminformer.com/",
+    "description": "",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "pangui",
+    "name": "PanGui",
+    "url": "https://www.pangui.io/",
+    "description": "A cross-platform, language-agnostic UI library with a razor sharp focus on performance, simplicity and expressive power.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["ui-ux", "editor"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "clay",
+    "name": "Clay",
+    "url": "https://www.nicbarker.com/clay",
+    "description": "Flex-box style UI auto layout library in C, with declarative syntax and microsecond performance.",
+    "category": "tech",
+    "type": "library",
+    "tags": ["ui-ux", "open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "pragma",
+    "name": "Pragma",
+    "url": "https://pragma.gg/engine",
+    "description": "The world's most comprehensive and extensible backend game engine.",
+    "category": "tech",
+    "type": "engine",
+    "tags": ["scripts", "indie"],
+    "pricing": "paid",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "brutal",
+    "name": "BRUTAL",
+    "url": "https://ahwoo.com/brutal",
+    "description": "A free, open source C# framework for making games, or your own game engine.",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source", "3d"],
+    "pricing": "free",
+    "commercialUse": "limited"
+  },
+  {
+    "id": "firecracker",
+    "name": "Firecracker",
+    "url": "https://github.com/firecracker-microvm/firecracker",
+    "description": "Secure and fast microVMs for serverless computing.",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "metaplay",
+    "name": "Metaplay",
+    "url": "https://www.metaplay.io/",
+    "description": "",
+    "category": "tech",
+    "type": "platform",
+    "tags": ["scripts", "indie"],
+    "pricing": "paid",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "gpui",
+    "name": "GPUI",
+    "url": "https://gpui.rs/",
+    "description": "",
+    "category": "tech",
+    "type": "library",
+    "tags": ["ui-ux", "open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "gbaas",
+    "name": "GBaaS.dev",
+    "url": "https://gbaas.dev/compare",
+    "description": "Side-by-side feature comparison of Game Backend as a Service platforms.",
+    "category": "tech",
+    "type": "website",
+    "tags": [],
+    "pricing": "free"
+  },
+  {
+    "id": "tumble",
+    "name": "Tumble",
+    "url": "https://isaac-mason.github.io/tumble/",
+    "description": "",
+    "category": "tech",
+    "type": "library",
+    "tags": ["3d", "physics","open-source"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "crashcat",
+    "name": "Crashcat",
+    "url": "https://crashcat.dev/",
+    "description": "",
+    "category": "tech",
+    "type": "library",
+    "tags": ["3d", "physics","open-source"],
+    "pricing": "free",
+    "commercialUse": "yes"
+  },
+  {
+    "id": "poo",
+    "name": "poo",
+    "url": "https://github.com/morajabi/poo",
+    "description": "",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source"],
+    "pricing": "free",
+    "commercialUse": "varies"
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "url": "https://github.com/morajabi/poo",
+    "description": "Free and open source distributed version control system.",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source","version-control"],
+    "pricing": "free",
+    "commercialUse": "yes"
   }
-
 ]
