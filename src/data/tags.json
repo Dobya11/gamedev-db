@@ -33,5 +33,6 @@
   { "id": "networking", "name": "Networking" },
   { "id": "profiling", "name": "Profiling" },
   { "id": "debugging", "name": "Debugging" },
+  { "id": "math", "name": "Math" },
   { "id": "version-control", "name": "Version control" }
 ]

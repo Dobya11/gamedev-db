@@ -2013,12 +2013,414 @@
   {
     "id": "git",
     "name": "Git",
-    "url": "https://github.com/morajabi/poo",
+    "url": "https://git-scm.com/",
     "description": "Free and open source distributed version control system.",
     "category": "tech",
     "type": "tool",
     "tags": ["open-source", "version-control"],
     "pricing": "free",
     "commercialUse": "yes"
+  },
+  {
+    "id": "helpful-git-commands-beginners",
+    "name": "Helpful Git Commands for Beginners",
+    "url": "https://dev.to/s2engineers/helpful-git-commands-for-beginners-40bm",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-programming-patterns",
+    "name": "Game Programming Patterns",
+    "url": "https://gameprogrammingpatterns.com/",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design", "scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "refactoring-guru",
+    "name": "Refactoring.Guru",
+    "url": "https://refactoring.guru/",
+    "description": "Refactoring.Guru makes it easy for you to discover everything you need to know about refactoring, design patterns, SOLID principles, and other smart programming topics.",
+    "category": "learning",
+    "type": "website",
+    "tags": ["game-design", "scripts", "beginner-friendly"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "3d-math-primer",
+    "name": "3D Math Primer for Graphics and Game Development",
+    "url": "https://gamemath.com/",
+    "description": "It is designed to teach you how to describe objects and their positions, orientations, and trajectories in 3D using mathematics.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["3d","math"],
+    "pricing": "free"
+  },
+  {
+    "id": "math-for-game-devs-freya-holmer",
+    "name": "Math for Game Devs — Freya Holmér",
+    "url": "https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "math-for-game-developers-jorge-rodriguez",
+    "name": "Math for Game Developers — Jorge Rodriguez",
+    "url": "https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": [],
+    "pricing": "free"
+  },
+  {
+    "id": "what-kind-of-math-game-developers",
+    "name": "What Kind of Math Should Game Developers Know?",
+    "url": "https://www.youtube.com/watch?v=eRVRioN4GwA",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": [],
+    "pricing": "free"
+  },
+  {
+    "id": "math-game-development-quaternions",
+    "name": "Math in Game Development Summit: A Visual Guide to Quaternions and Dual Quaternions",
+    "url": "https://www.youtube.com/watch?v=en2QcehKJd8",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "predictable-projectiles",
+    "name": "Math for Game Programmers: Predictable Projectiles",
+    "url": "https://www.youtube.com/watch?v=6OkhjWUIUf0",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "building-a-better-jump",
+    "name": "Math for Game Programmers: Building a Better Jump",
+    "url": "https://www.youtube.com/watch?v=hG9SzQxaCm8",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "procedural-content-generation-games",
+    "name": "Procedural Content Generation in Games",
+    "url": "https://www.pcgbook.com/",
+    "description": "A textbook and an overview of current research.",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-networking-resources",
+    "name": "Game Networking Resources",
+    "url": "https://github.com/ThusSpokeNomad/GameNetworkingResources",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["scripts", "open-source"],
+    "pricing": "free"
+  },
+  {
+    "id": "gameci",
+    "name": "GameCI",
+    "url": "https://game.ci/",
+    "description": "",
+    "category": "tech",
+    "type": "tool",
+    "tags": ["open-source"],
+    "pricing": "free"
+  },
+  {
+    "id": "learn-x-in-y-minutes",
+    "name": "Learn X in Y Minutes",
+    "url": "https://learnxinyminutes.com/",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "cs50-introduction-game-development-2018",
+    "name": "CS50's Introduction to Game Development 2018",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh",
+    "description": "This course picks up where CS50x leaves off, focusing on the development of 2D and 3D interactive games.",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["2d", "3d", "beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "advances-real-time-rendering",
+    "name": "Advances in Real-Time Rendering in Games",
+    "url": "https://advances.realtimerendering.com/",
+    "description": "Welcome to the home of the well-established series of SIGGRAPH courses, covering late-breaking work and advances in real-time computer graphics for games!",
+    "category": "learning",
+    "type": "library",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "rendering-engine-architecture-conference",
+    "name": "Rendering Engine Architecture Conference",
+    "url": "https://enginearchitecture.org/",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+
+  {
+    "id": "glitch-broke-links-cel-shading",
+    "name": "The Glitch that Broke Link's Cel Shading",
+    "url": "https://www.youtube.com/watch?v=By7qcgaqGI4",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "computer-science-crash-course",
+    "name": "Computer Science Crash Course",
+    "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "introduction-git-github-brian-yu",
+    "name": "An Introduction to Git and GitHub — Brian Yu",
+    "url": "https://www.youtube.com/watch?v=MJUJ4wbFm_A",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "life-of-a-pixel",
+    "name": "Life of a Pixel",
+    "url": "https://docs.google.com/presentation/d/1boPxbgNrTU0ddsc144rcXayGA_WF53k96imRH8Mp34Y/edit",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "v8-garbage-collection",
+    "name": "A Tour of V8: Garbage Collection",
+    "url": "https://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "v8-memory-consumption",
+    "name": "Optimizing V8 Memory Consumption",
+    "url": "https://v8.dev/blog/optimizing-v8-memory",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/",
+    "description": "",
+    "category": "learning",
+    "type": "author",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "graphics-programming-conference",
+    "name": "Graphics Programming Conference",
+    "url": "https://www.youtube.com/@GraphicsProgrammingConference",
+    "description": "The Graphics Programming Conference is an annual conference that focuses on real-time and interactive graphics programming.",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "gabriel-gambetta",
+    "name": "Gabriel Gambetta",
+    "url": "https://www.gabrielgambetta.com/",
+    "description": "",
+    "category": "learning",
+    "type": "author",
+    "tags": ["scripts", "3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "20-games-challenge",
+    "name": "20 Games Challenge",
+    "url": "https://20_games_challenge.gitlab.io/",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["beginner-friendly", "game-design"],
+    "pricing": "free"
+  },
+  {
+    "id": "ben-cloward",
+    "name": "Ben Cloward — Shader Creation",
+    "url": "https://www.youtube.com/@bencloward",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "ffmpeg-asm-lessons",
+    "name": "ASM Lessons by FFmpeg",
+    "url": "https://github.com/FFmpeg/asm-lessons",
+    "description": "",
+    "category": "learning",
+    "type": "library",
+    "tags": ["open-source", "scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "harvard-cs50-2026",
+    "name": "Harvard CS50 (2026) — Full Computer Science University Course",
+    "url": "https://youtu.be/gmuTjeQUbTM",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "game-ai-pro",
+    "name": "Game AI Pro",
+    "url": "https://www.gameaipro.com/",
+    "description": "All book chapters are free to download.",
+    "category": "learning",
+    "type": "library",
+    "tags": ["game-design", "scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "roguelike-celebration-game-architecture-ecs",
+    "name": "Roguelike Celebration 2018: Is There More to Game Architecture than ECS?",
+    "url": "https://www.youtube.com/watch?v=JxI3Eu5DPwE",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["game-design", "scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "bob-nystrom-programming-languages",
+    "name": "Bob Nystrom — Stuff I Wrote About Programming Languages",
+    "url": "https://journal.stuffwithstuff.com/category/language/",
+    "description": "",
+    "category": "learning",
+    "type": "author",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "systemdesign-one",
+    "name": "systemdesign.one",
+    "url": "https://systemdesign.one/",
+    "description": "",
+    "category": "learning",
+    "type": "website",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "distributed-systems-fourth-edition",
+    "name": "Distributed Systems, 4th Edition",
+    "url": "https://www.distributed-systems.net/index.php/books/ds4/",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "martin-fowler",
+    "name": "Martin Fowler",
+    "url": "https://martinfowler.com/",
+    "description": "",
+    "category": "learning",
+    "type": "author",
+    "tags": ["scripts"],
+    "pricing": "free"
+  },
+  {
+    "id": "how-id-learn-graphics-programming",
+    "name": "How I'd Learn Graphics Programming Today",
+    "url": "https://www.proceduralpixels.com/blog/how-i-d-learn-graphics-programming-today",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["3d", "beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "yesql",
+    "name": "YeSQL — Practical PostgreSQL Lessons",
+    "url": "https://tapoueh.org/blog/2026/08/introducing-yesql-practical-postgresql-one-concept-at-a-time/",
+    "description": "",
+    "category": "learning",
+    "type": "documentation",
+    "tags": ["scripts", "beginner-friendly"],
+    "pricing": "free"
+  },
+  {
+    "id": "cem-yuksel-computer-graphics",
+    "name": "Introduction to Computer Graphics — Cem Yuksel",
+    "url": "https://www.youtube.com/playlist?list=PLplnkTzzqsZTfYh4UbhLGpI5kGd5oW_Hh",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
+  },
+  {
+    "id": "arm-game-developers",
+    "name": "Arm Game Developers",
+    "url": "https://www.youtube.com/@armgamedevelopers",
+    "description": "",
+    "category": "learning",
+    "type": "youtube",
+    "tags": ["3d"],
+    "pricing": "free"
   }
+
 ]

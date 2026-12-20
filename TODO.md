@@ -16,7 +16,7 @@
   - [x] Game Design Learning
   - [x] Game Writing Narrative Design
   - [x] Programming Libraries and Tools
-  - [ ] Programmer Learning
+  - [x] Programmer Learning
   - [ ] Web Game Development
   - [ ] Unity + Unreal + Godot
   - [ ] Community Management Learning Resources
