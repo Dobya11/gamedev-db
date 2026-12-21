@@ -3,5 +3,9 @@
   { "id": "assets", "name": "Game Assets" },
   { "id": "learning", "name": "Learning & Tutorials" },
   { "id": "publishing", "name": "Publishing" },
-  { "id": "community", "name": "Community" }
+  { "id": "community", "name": "Community" },
+  { "id": "art", "name": "Art & Visuals" },
+  { "id": "audio", "name": "Audio" },
+  { "id": "accessibility", "name": "Accessibility" },
+  { "id": "backend", "name": "Backend & Infrastructure" }
 ]

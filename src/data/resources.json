@@ -73,7 +73,7 @@
   },
   {
     "id": "itch-io-assets",
-    "name": "itch.io",
+    "name": "itch.io Game Assets",
     "url": "https://itch.io/game-assets",
     "description": "Libarary of game assets on itch.io.",
     "category": "assets",
@@ -87,7 +87,9 @@
       "music",
       "textures",
       "voxel",
-      "animation"
+      "animation",
+      "models",
+      "sprites"
     ],
     "pricing": "varies",
     "commercialUse": "varies",
@@ -99,7 +101,15 @@
     "url": "https://unity.com/",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "animation", "pixel-art", "unity"],
+    "tags": [
+      "2d",
+      "3d",
+      "animation",
+      "pixel-art",
+      "unity",
+      "rendering",
+      "shaders"
+    ],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -109,7 +119,7 @@
     "url": "https://www.unrealengine.com/",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "animation"],
+    "tags": ["2d", "3d", "animation", "rendering", "shaders"],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -120,7 +130,7 @@
     "description": "Makes 3D Game Assets, mostly for free.",
     "category": "assets",
     "type": "author",
-    "tags": ["2d", "3d", "indie"],
+    "tags": ["2d", "3d", "indie", "low-poly"],
     "pricing": "varies",
     "commercialUse": "yes",
     "featured": true
@@ -132,7 +142,15 @@
     "description": "Small, fast, open source JavaScript game engine.",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "3d", "open-source", "indie", "animation"],
+    "tags": [
+      "2d",
+      "3d",
+      "open-source",
+      "indie",
+      "animation",
+      "webdev",
+      "javascript"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -154,7 +172,7 @@
     "description": "Browser based Block or text based code, 2D games engine designed for those learning to code. ",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d"],
+    "tags": ["2d", "beginner-friendly"],
     "pricing": "free",
     "commercialUse": "no"
   },
@@ -164,7 +182,7 @@
     "url": "https://www.lexaloffle.com/pico-8.php/",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "indie", "pixel-art"],
+    "tags": ["2d", "indie", "pixel-art", "retro"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -186,7 +204,13 @@
     "description": "An open-source HTML5 puzzle game engine.",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "open-source", "indie"],
+    "tags": [
+      "2d",
+      "open-source",
+      "indie",
+      "beginner-friendly",
+      "game-mechanics"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -197,7 +221,7 @@
     "description": "Simple web-based, free and open-source visual novel editor that can be used in a web browser. ",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "open-source", "indie"],
+    "tags": ["2d", "open-source", "indie", "narrative"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -208,7 +232,14 @@
     "description": "A quick and easy to use drag and drop retro game creator for your favourite handheld video game system.",
     "category": "tech",
     "type": "engine",
-    "tags": ["2d", "open-source", "indie", "pixel-art"],
+    "tags": [
+      "2d",
+      "open-source",
+      "indie",
+      "pixel-art",
+      "beginner-friendly",
+      "retro"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -260,9 +291,9 @@
     "name": "A Sound Effect",
     "url": "https://www.asoundeffect.com/",
     "description": "Largest site for independet sound effects.",
-    "category": "assets",
+    "category": "audio",
     "type": "marketplace",
-    "tags": ["sounds", "indie"],
+    "tags": ["sounds", "indie", "sfx"],
     "pricing": "varies",
     "commercialUse": "varies"
   },
@@ -271,9 +302,9 @@
     "name": "ZapSplat",
     "url": "https://www.zapsplat.com/",
     "description": "Over 160,000 sound effects, 750+ SFX packs and more than 1000 royalty free music tracks - free for commercial and non commercial use with professional licensing.",
-    "category": "assets",
+    "category": "audio",
     "type": "marketplace",
-    "tags": ["sounds", "music"],
+    "tags": ["sounds", "music", "sfx"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -282,9 +313,9 @@
     "name": "DailySounds",
     "url": "https://dailysounds.org/",
     "description": "Free sound effects for YouTubers, podcasters & creators.",
-    "category": "assets",
+    "category": "audio",
     "type": "library",
-    "tags": ["sounds"],
+    "tags": ["sounds", "sfx"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -293,9 +324,9 @@
     "name": "SONNIS",
     "url": "https://sonniss.com/",
     "description": "Sound effects libraries built for professional productions - from game development and film to post-production and broadcast.",
-    "category": "assets",
-    "type": "website",
-    "tags": ["sounds"],
+    "category": "audio",
+    "type": "library",
+    "tags": ["sounds", "sfx"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -304,9 +335,9 @@
     "name": "Audacity",
     "url": "https://www.audacityteam.org/",
     "description": "The world's most popular audio editing and recording app.",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["sounds", "music", "editor", "open-source"],
+    "tags": ["sounds", "music", "editor", "open-source", "sfx"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -314,9 +345,9 @@
     "id": "bfxr",
     "name": "Bfxr",
     "url": "https://www.bfxr.net/",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["sounds", "generator", "open-source"],
+    "tags": ["sounds", "generator", "open-source", "sfx", "chiptune", "retro"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -325,9 +356,17 @@
     "name": "Bosca Ceoil: The Blue Album",
     "url": "https://yurisizov.itch.io/boscaceoil-blue",
     "description": "Bosca Ceoil: The Blue Album is a simple and beginner-friendly app for making music.",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["sounds", "music", "editor", "open-source", "beginner-friendly"],
+    "tags": [
+      "sounds",
+      "music",
+      "editor",
+      "open-source",
+      "beginner-friendly",
+      "chiptune",
+      "retro"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -336,9 +375,16 @@
     "name": "ChipTone",
     "url": "https://sfbgames.itch.io/chiptone",
     "description": "Free tool for generating sound effects, mainly for games but they could be used for anything you like.",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["sounds", "generator", "beginner-friendly"],
+    "tags": [
+      "sounds",
+      "generator",
+      "beginner-friendly",
+      "sfx",
+      "chiptune",
+      "retro"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -346,9 +392,16 @@
     "id": "beepbox",
     "name": "BeepBox",
     "url": "https://www.beepbox.co/",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["music", "editor", "beginner-friendly", "open-source"],
+    "tags": [
+      "music",
+      "editor",
+      "beginner-friendly",
+      "open-source",
+      "chiptune",
+      "retro"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -356,9 +409,16 @@
     "id": "ultrabox",
     "name": "UltraBox",
     "url": "https://ultraabox.github.io/",
-    "category": "tech",
+    "category": "audio",
     "type": "tool",
-    "tags": ["music", "editor", "beginner-friendly", "open-source"],
+    "tags": [
+      "music",
+      "editor",
+      "beginner-friendly",
+      "open-source",
+      "chiptune",
+      "retro"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -367,7 +427,7 @@
     "name": "Game Audio Learning",
     "url": "https://www.gameaudiolearning.com/",
     "description": "The Place To Learn All Things Game Audio.",
-    "category": "learning",
+    "category": "audio",
     "type": "website",
     "tags": ["sounds", "beginner-friendly"],
     "pricing": "free"
@@ -377,12 +437,11 @@
     "name": "FMOD Skill Tree",
     "url": "https://skilltree.fmod.com/",
     "description": "Learn FMOD to prepare for a successful career in today’s interactive audio industry. ",
-    "category": "learning",
+    "category": "audio",
     "type": "website",
     "tags": ["sounds", "beginner-friendly"],
     "pricing": "free"
   },
-
   {
     "id": "city-map-generator",
     "name": "City Map Generator",
@@ -390,7 +449,14 @@
     "description": "Create procedural American-style cities right in the browser.",
     "category": "tech",
     "type": "tool",
-    "tags": ["open-source", "generator", "game-design", "map"],
+    "tags": [
+      "open-source",
+      "generator",
+      "game-design",
+      "map",
+      "procedural",
+      "world-design"
+    ],
     "pricing": "free"
   },
   {
@@ -400,7 +466,7 @@
     "description": "Draw D&D battle maps and dungeon maps right in your browser, or generate random dungeons instantly.",
     "category": "tech",
     "type": "tool",
-    "tags": ["generator", "game-design", "map"],
+    "tags": ["generator", "game-design", "map", "level-design", "world-design"],
     "pricing": "free"
   },
   {
@@ -410,7 +476,7 @@
     "description": "Grid Cartographer is an intuitive map creation tool.",
     "category": "tech",
     "type": "tool",
-    "tags": ["editor", "game-design", "map"],
+    "tags": ["editor", "game-design", "map", "level-design"],
     "pricing": "free"
   },
   {
@@ -420,7 +486,14 @@
     "description": "You may use maps as they are, edit them or even create a new map from scratch.",
     "category": "tech",
     "type": "tool",
-    "tags": ["generator", "game-design", "map"],
+    "tags": [
+      "generator",
+      "game-design",
+      "map",
+      "procedural",
+      "world-design",
+      "open-source"
+    ],
     "pricing": "free"
   },
   {
@@ -438,9 +511,9 @@
     "name": "Itembase",
     "url": "https://itembase.dev/",
     "description": "Design, simulate, and control your game economy, then ship live updates without spreadsheets.",
-    "category": "tech",
+    "category": "backend",
     "type": "tool",
-    "tags": ["game-design", "plan"],
+    "tags": ["game-design", "plan", "backend", "multiplayer"],
     "pricing": "free"
   },
   {
@@ -460,7 +533,7 @@
     "description": "Multi size bitmap font for English, Chinese, Korean and Japanese.",
     "category": "assets",
     "type": "asset",
-    "tags": ["fonts"],
+    "tags": ["fonts", "pixel-art"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -471,7 +544,7 @@
     "description": "Typeface designed against some common symptoms of dyslexia.",
     "category": "assets",
     "type": "asset",
-    "tags": ["fonts"],
+    "tags": ["fonts", "accessibility"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -491,7 +564,7 @@
     "url": "https://maurycyz.com/projects/mcufont/",
     "category": "assets",
     "type": "asset",
-    "tags": ["fonts"],
+    "tags": ["fonts", "pixel-art", "retro"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -531,7 +604,7 @@
     "url": "https://fonts.google.com/",
     "category": "assets",
     "type": "platform",
-    "tags": ["fonts"],
+    "tags": ["fonts", "webdev"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -542,7 +615,7 @@
     "description": "Free 3D Assets for Everyone and Everything.",
     "category": "assets",
     "type": "library",
-    "tags": ["textures", "pbr"],
+    "tags": ["textures", "pbr", "3d", "models", "materials"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -553,7 +626,7 @@
     "description": "The Public 3D Asset Library.",
     "category": "assets",
     "type": "library",
-    "tags": ["textures", "3d"],
+    "tags": ["textures", "3d", "models", "materials", "pbr"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -564,7 +637,7 @@
     "description": "An ever growing collection of free game icons.",
     "category": "assets",
     "type": "library",
-    "tags": ["2d", "open-source"],
+    "tags": ["2d", "open-source", "icons", "vector"],
     "pricing": "free",
     "commercialUse": "attribution"
   },
@@ -575,7 +648,7 @@
     "description": "Quality assets for everyone.",
     "category": "assets",
     "type": "library",
-    "tags": ["2d", "3d", "animation"],
+    "tags": ["2d", "3d", "animation", "models", "sprites"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -586,7 +659,7 @@
     "description": "",
     "category": "assets",
     "type": "library",
-    "tags": ["icons"],
+    "tags": ["icons", "vector"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -597,7 +670,7 @@
     "description": "",
     "category": "assets",
     "type": "library",
-    "tags": ["icons", "open-source"],
+    "tags": ["icons", "open-source", "vector", "ui-ux"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -608,7 +681,7 @@
     "description": "A collection of simple and consistent open-source icons.",
     "category": "assets",
     "type": "library",
-    "tags": ["icons", "open-source"],
+    "tags": ["icons", "open-source", "vector", "ui-ux"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -619,7 +692,7 @@
     "description": "Beautiful & consistent icons made by the community.",
     "category": "assets",
     "type": "library",
-    "tags": ["icons", "open-source"],
+    "tags": ["icons", "open-source", "vector", "ui-ux"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -630,7 +703,7 @@
     "description": "Offers high-quality premium and free 2D-game assets for your project.",
     "category": "assets",
     "type": "author",
-    "tags": ["2d", "pixel-art", "icons", "animation"],
+    "tags": ["2d", "pixel-art", "icons", "animation", "sprites", "tilesets"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -641,7 +714,7 @@
     "description": "A set of free to use blockout textures to make level prototypes.",
     "category": "assets",
     "type": "asset",
-    "tags": ["textures", "game-design"],
+    "tags": ["textures", "game-design", "3d", "level-design"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -652,7 +725,7 @@
     "description": "",
     "category": "assets",
     "type": "author",
-    "tags": ["3d", "animation", "low-poly"],
+    "tags": ["3d", "animation", "low-poly", "models"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -663,7 +736,7 @@
     "description": "A set of free to use blockout textures to make level prototypes.",
     "category": "assets",
     "type": "marketplace",
-    "tags": ["3d", "low-poly", "animation"],
+    "tags": ["3d", "low-poly", "animation", "models"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -674,7 +747,7 @@
     "description": "",
     "category": "assets",
     "type": "author",
-    "tags": ["3d", "low-poly"],
+    "tags": ["3d", "low-poly", "models"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -696,7 +769,7 @@
     "description": "",
     "category": "assets",
     "type": "marketplace",
-    "tags": ["2d", "pixel-art", "sounds", "fonts"],
+    "tags": ["2d", "pixel-art", "sounds", "fonts", "icons"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -707,7 +780,7 @@
     "description": "A collection of cute and cozy low-poly 3D asset sets designed for game environments and props.",
     "category": "assets",
     "type": "author",
-    "tags": ["3d", "low-poly"],
+    "tags": ["3d", "low-poly", "models"],
     "pricing": "paid",
     "commercialUse": "varies"
   },
@@ -718,7 +791,7 @@
     "description": "",
     "category": "assets",
     "type": "author",
-    "tags": ["3d"],
+    "tags": ["3d", "models"],
     "pricing": "varies",
     "commercialUse": "yes"
   },
@@ -729,7 +802,7 @@
     "description": "Preview effects, adjust the settings, then copy or download them for your game.",
     "category": "tech",
     "type": "tool",
-    "tags": ["3d", "editor", "generator"],
+    "tags": ["3d", "editor", "generator", "vfx", "shaders"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -740,7 +813,7 @@
     "description": "Freelancer Pixel Artist and available for short or long term commissions.",
     "category": "assets",
     "type": "author",
-    "tags": ["2d", "pixel-art", "animation"],
+    "tags": ["2d", "pixel-art", "animation", "concept-art"],
     "pricing": "varies",
     "commercialUse": "attribution"
   },
@@ -751,17 +824,17 @@
     "description": "Find and share free game assets including 2D sprites, 3D models, audio, code and more!",
     "category": "community",
     "type": "subreddit",
-    "tags": ["indie"],
+    "tags": ["indie", "models", "sprites", "sfx"],
     "featured": true
   },
   {
     "id": "lospec-palletes",
-    "name": "Lospec",
+    "name": "Lospec Palettes",
     "url": "https://lospec.com/palette-list",
     "description": "A database of palettes for pixel art.",
-    "category": "assets",
+    "category": "art",
     "type": "library",
-    "tags": ["2d", "pixel-art"],
+    "tags": ["2d", "pixel-art", "palettes"],
     "pricing": "free",
     "commercialUse": "yes",
     "featured": true
@@ -773,16 +846,16 @@
     "description": "A home for digitally restrictive art.",
     "category": "community",
     "type": "website",
-    "tags": ["2d", "pixel-art"]
+    "tags": ["2d", "pixel-art", "palettes"]
   },
   {
     "id": "asset-forge",
     "name": "Assert Forge",
     "url": "http://assetforge.io/",
     "description": "Using Asset Forge, anyone can create 3D models and 2D sprites for their games. ",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor", "low-poly"],
+    "tags": ["3d", "editor", "low-poly", "models", "sprites"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -791,9 +864,9 @@
     "name": "Kenney Shape",
     "url": "http://kenney.itch.io/kenney-shape",
     "description": "reate 2D pixel art using a variety of shapes, adjust the depth of individual pixels, and transform your designs into extruded 3D models in just a few clicks.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "voxel", "editor"],
+    "tags": ["3d", "voxel", "editor", "2d", "pixel-art", "sprites"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -802,9 +875,17 @@
     "name": "Blender",
     "url": "https://www.blender.org/",
     "description": "A community project coordinated by the Blender Foundation, primarily funded by donations.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "3d", "editor", "open-source", "animation"],
+    "tags": [
+      "2d",
+      "3d",
+      "editor",
+      "open-source",
+      "animation",
+      "models",
+      "rendering"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -813,9 +894,9 @@
     "name": "Sprytile",
     "url": "https://github.com/Sprytile/Sprytile",
     "description": "A Blender addon for creating tile based low spec 3D scenes.",
-    "category": "tech",
+    "category": "art",
     "type": "addon",
-    "tags": ["3d", "editor", "open-source"],
+    "tags": ["3d", "editor", "open-source", "tilesets", "models"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -824,9 +905,9 @@
     "name": "Crocotile 3D",
     "url": "https://crocotile3d.com/",
     "description": "Create 3d models and environments with tiles.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "3d", "editor"],
+    "tags": ["2d", "3d", "editor", "tilesets", "models"],
     "pricing": "paid",
     "commercialUse": "varies"
   },
@@ -835,7 +916,7 @@
     "name": "Blockbench",
     "url": "https://www.blockbench.net/",
     "description": "A low-poly 3D model editor.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
     "tags": [
       "3d",
@@ -844,7 +925,8 @@
       "2d",
       "low-poly",
       "pixel-art",
-      "animation"
+      "animation",
+      "models"
     ],
     "pricing": "free",
     "commercialUse": "yes"
@@ -854,9 +936,9 @@
     "name": "Photopea",
     "url": "https://www.photopea.com/",
     "description": "Free Online Photo Editor.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor"],
+    "tags": ["2d", "editor", "drawing"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -867,7 +949,7 @@
     "description": "Tools for developers.",
     "category": "tech",
     "type": "tool",
-    "tags": ["2d", "converter", "3d", "editor"],
+    "tags": ["2d", "converter", "3d", "editor", "textures"],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -878,7 +960,7 @@
     "description": "Tools for making websites fast, expressive, accessible, and green.",
     "category": "tech",
     "type": "tool",
-    "tags": ["2d", "generator", "editor", "pixel-art"],
+    "tags": ["2d", "generator", "editor", "pixel-art", "webdev"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -887,9 +969,9 @@
     "name": "Pixel It",
     "url": "https://giventofly.github.io/pixelit/",
     "description": "A JavaScript library and browser-based tool for converting images into customizable pixel art.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "pixel-art", "converter", "editor", "open-source"],
+    "tags": ["2d", "pixel-art", "converter", "editor", "open-source", "webdev"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -898,9 +980,9 @@
     "name": "Plasticity",
     "url": "https://www.plasticity.xyz/",
     "description": "A workflow optimized for creativity, unparalleled fillets, sophisticated surface modeling, and the most advanced direct editing tools.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor"],
+    "tags": ["3d", "editor", "models"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -909,9 +991,9 @@
     "name": "Mesh2Motion",
     "url": "https://mesh2motion.org/",
     "description": "3D animation library and auto-rigging tool for web and game engines.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor", "open-source", "animation"],
+    "tags": ["3d", "editor", "open-source", "animation", "rigging", "models"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -920,9 +1002,9 @@
     "name": "Harmony",
     "url": "https://www.toonboom.com/products/harmony",
     "description": "All-in-one animation solution",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor", "animation"],
+    "tags": ["2d", "editor", "animation", "rigging"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -931,9 +1013,9 @@
     "name": "Storyboard Pro",
     "url": "https://www.toonboom.com/products/storyboard-pro",
     "description": "Your Complete Storyboarding Solution",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor", "game-design"],
+    "tags": ["2d", "editor", "game-design", "narrative", "plan"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -942,9 +1024,9 @@
     "name": "Moho",
     "url": "https://moho.lostmarble.com/",
     "description": "A 2D animation software featuring vector drawing, character rigging, bone systems, and timeline-based animation.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor", "animation"],
+    "tags": ["2d", "editor", "animation", "rigging", "vector"],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -953,9 +1035,9 @@
     "name": "PaintZ",
     "url": "https://paintz.app/",
     "description": "",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor"],
+    "tags": ["2d", "editor", "drawing", "webdev"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -964,9 +1046,9 @@
     "name": "Autodesk Project Falcon",
     "url": "https://www.autodesk.com/solutions/media-entertainment/project-falcon",
     "description": "",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor"],
+    "tags": ["3d", "editor", "vfx"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -975,9 +1057,9 @@
     "name": "Autodesk AutoCAD",
     "url": "https://www.autodesk.com/products/autocad/overview",
     "description": "Faster, smarter 2D and 3D drafting",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor"],
+    "tags": ["3d", "editor", "2d"],
     "pricing": "paid",
     "commercialUse": "varies"
   },
@@ -986,9 +1068,9 @@
     "name": "ArcBrush",
     "url": "https://arcbrush.com/",
     "description": "The node-based image editor.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "3d", "pbr", "editor"],
+    "tags": ["2d", "3d", "pbr", "editor", "shaders", "materials", "textures"],
     "pricing": "freemium",
     "commercialUse": "limited"
   },
@@ -997,9 +1079,9 @@
     "name": "BetterRef",
     "url": "https://betterref.net/",
     "description": "",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "3d"],
+    "tags": ["2d", "3d", "reference"],
     "pricing": "free"
   },
   {
@@ -1007,9 +1089,9 @@
     "name": "Awesome Blender",
     "url": "https://awesome-blender.vercel.app/",
     "description": "Curated Blender add-ons, 3D assets, HDRIs, standalone software, tutorials, and community hubs.",
-    "category": "tech",
+    "category": "art",
     "type": "library",
-    "tags": ["3d", "open-source"],
+    "tags": ["3d", "open-source", "models"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1018,9 +1100,17 @@
     "name": "ArmorPaint",
     "url": "https://armorpaint.org/",
     "description": "Stand-alone software designed for physically-based texture painting. ",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "pbr", "textures", "editor", "open-source"],
+    "tags": [
+      "3d",
+      "pbr",
+      "textures",
+      "editor",
+      "open-source",
+      "models",
+      "materials"
+    ],
     "pricing": "paid",
     "commercialUse": "yes"
   },
@@ -1029,9 +1119,9 @@
     "name": "ActionForge",
     "url": "https://actionforge.app/",
     "description": "",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "editor", "animation"],
+    "tags": ["3d", "editor", "animation", "game-mechanics"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1040,9 +1130,9 @@
     "name": "Mixamo",
     "url": "https://www.mixamo.com/#/",
     "description": "Animate 3D characters for games, film, and more.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["3d", "generator", "animation"],
+    "tags": ["3d", "generator", "animation", "rigging", "models"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1051,9 +1141,9 @@
     "name": "PoseMyArt",
     "url": "https://posemy.art/",
     "description": "A simple yet powerful 3D model poser built for artists by artists.",
-    "category": "learning",
-    "type": "website",
-    "tags": ["3d", "editor"],
+    "category": "art",
+    "type": "tool",
+    "tags": ["3d", "editor", "drawing", "reference"],
     "pricing": "free"
   },
   {
@@ -1061,9 +1151,9 @@
     "name": "Pixar in a Box",
     "url": "https://www.khanacademy.org/computing/pixar",
     "description": "Pixar in a Box is a behind-the-scenes look at how Pixar artists do their jobs.",
-    "category": "learning",
-    "type": "website",
-    "tags": ["2d", "3d", "animation"],
+    "category": "art",
+    "type": "course",
+    "tags": ["2d", "3d", "animation", "beginner-friendly"],
     "pricing": "free"
   },
   {
@@ -1071,9 +1161,9 @@
     "name": "The Concept Artist's Guide to the Gamelaxy",
     "url": "https://padlet.com/gamelaxy/the-concept-artist-s-guide-to-the-gamelaxy-cikvskfjr2r4hnap",
     "description": "",
-    "category": "learning",
+    "category": "art",
     "type": "library",
-    "tags": ["2d", "3d", "game-design"],
+    "tags": ["2d", "3d", "game-design", "concept-art", "drawing"],
     "pricing": "free"
   },
   {
@@ -1081,9 +1171,9 @@
     "name": "Quickposes",
     "url": "https://quickposes.com/en/gestures/challenges",
     "description": "Learning resources/challenges to improve drawing poses.",
-    "category": "learning",
+    "category": "art",
     "type": "website",
-    "tags": ["2d"],
+    "tags": ["2d", "drawing", "reference"],
     "pricing": "free"
   },
   {
@@ -1092,8 +1182,8 @@
     "url": "https://noclip.website/",
     "description": "Load and fly through levels from popular retro games.",
     "category": "learning",
-    "type": "library",
-    "tags": ["3d", "game-design"],
+    "type": "tool",
+    "tags": ["3d", "game-design", "level-design", "reference"],
     "pricing": "free"
   },
   {
@@ -1101,9 +1191,9 @@
     "name": "This is Animation",
     "url": "https://www.yellowbrick.co/sony",
     "description": "Free-to-access online course from Sony Pictures Animation, Sony Pictures Imageworks, and Yellowbrick.",
-    "category": "learning",
-    "type": "website",
-    "tags": ["animation"],
+    "category": "art",
+    "type": "course",
+    "tags": ["animation", "beginner-friendly"],
     "pricing": "free"
   },
   {
@@ -1111,9 +1201,9 @@
     "name": "Dota 2 Workshop - Character Art Guide",
     "url": "https://help.steampowered.com/en/faqs/view/0688-7692-4D5A-1935",
     "description": "",
-    "category": "learning",
+    "category": "art",
     "type": "documentation",
-    "tags": ["3d", "game-design"],
+    "tags": ["3d", "game-design", "rigging", "reference"],
     "pricing": "free"
   },
   {
@@ -1121,9 +1211,9 @@
     "name": "Game VFX Database",
     "url": "https://gamevfxdb.com/",
     "description": "A free, non-commercial reference library of real-time visual effects from games.",
-    "category": "learning",
+    "category": "art",
     "type": "library",
-    "tags": ["3d", "animation"],
+    "tags": ["3d", "animation", "vfx", "reference"],
     "pricing": "free"
   },
   {
@@ -1141,9 +1231,9 @@
     "name": "Schoolism",
     "url": "https://schoolism.com/",
     "description": "Learn from industry leaders and reach your artistic goals faster.",
-    "category": "learning",
+    "category": "art",
     "type": "website",
-    "tags": ["2d", "3d", "animation"],
+    "tags": ["2d", "3d", "animation", "concept-art", "drawing"],
     "pricing": "paid"
   },
   {
@@ -1151,9 +1241,9 @@
     "name": "Drawabox",
     "url": "https://drawabox.com/",
     "description": "A set of free exercise-based lessons that focus on the core fundamentals of drawing.",
-    "category": "learning",
-    "type": "website",
-    "tags": ["2d"],
+    "category": "art",
+    "type": "course",
+    "tags": ["2d", "drawing", "beginner-friendly"],
     "pricing": "free"
   },
   {
@@ -1161,9 +1251,9 @@
     "name": "Rijksmuseum Collection",
     "url": "https://www.rijksmuseum.nl/en/collection",
     "description": "",
-    "category": "learning",
+    "category": "art",
     "type": "library",
-    "tags": ["2d"],
+    "tags": ["2d", "reference", "drawing"],
     "pricing": "free"
   },
   {
@@ -1171,9 +1261,9 @@
     "name": "ShotDeck",
     "url": "https://shotdeck.com/",
     "description": "",
-    "category": "learning",
+    "category": "art",
     "type": "library",
-    "tags": ["2d", "3d"],
+    "tags": ["2d", "3d", "reference"],
     "pricing": "paid"
   },
   {
@@ -1181,9 +1271,9 @@
     "name": "Aseprite",
     "url": "https://aseprite.org/",
     "description": "Animated sprite editor & pixel art tool.",
-    "category": "tech",
+    "category": "art",
     "type": "tool",
-    "tags": ["2d", "editor", "pixel-art", "open-source"],
+    "tags": ["2d", "editor", "pixel-art", "open-source", "sprites"],
     "pricing": "paid",
     "commercialUse": "yes",
     "featured": true
@@ -1195,7 +1285,7 @@
     "description": "",
     "category": "community",
     "type": "subreddit",
-    "tags": ["pixel-art"]
+    "tags": ["pixel-art", "sprites"]
   },
   {
     "id": "r-blockbench",
@@ -1204,7 +1294,7 @@
     "description": "Official subreddit for Blockbench, a low-poly 3D model editor!",
     "category": "community",
     "type": "subreddit",
-    "tags": ["pixel-art", "low-poly", "3d"]
+    "tags": ["pixel-art", "low-poly", "3d", "models"]
   },
   {
     "id": "r-unrealengine",
@@ -1231,7 +1321,7 @@
     "description": "The subreddit covers various game development aspects, including programming, design, writing, art, game jams, postmortems, and marketing. ",
     "category": "community",
     "type": "subreddit",
-    "tags": []
+    "tags": ["game-design", "indie"]
   },
   {
     "id": "r-godot",
@@ -1319,9 +1409,9 @@
     "name": "We Can Fix It in UI",
     "url": "https://wcfiiui.notion.site/WE-CAN-FIX-IT-IN-UI-5f2712f7096643829b9b8ed14325d38c",
     "description": "",
-    "category": "learning",
+    "category": "accessibility",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux"],
     "pricing": "free"
   },
   {
@@ -1331,7 +1421,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux", "reference"],
     "pricing": "free"
   },
   {
@@ -1341,7 +1431,7 @@
     "description": "Creative tool for video games lovers and game designers.",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux", "reference"],
     "pricing": "free"
   },
   {
@@ -1349,9 +1439,9 @@
     "name": "Celia Hodent's Resources",
     "url": "https://celiahodent.com/resources/",
     "description": "",
-    "category": "learning",
+    "category": "accessibility",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux", "accessibility"],
     "pricing": "free"
   },
   {
@@ -1361,7 +1451,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux", "accessibility"],
     "pricing": "free"
   },
   {
@@ -1371,7 +1461,7 @@
     "description": "",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux"],
     "pricing": "free"
   },
   {
@@ -1380,8 +1470,8 @@
     "url": "https://www.learngameuxdesign.com/",
     "description": "",
     "category": "learning",
-    "type": "website",
-    "tags": ["game-design"],
+    "type": "course",
+    "tags": ["game-design", "ui-ux"],
     "pricing": "freemium"
   },
   {
@@ -1391,7 +1481,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux"],
     "pricing": "free"
   },
   {
@@ -1399,9 +1489,9 @@
     "name": "Game Accessibility Guidelines",
     "url": "https://gameaccessibilityguidelines.com/",
     "description": "A straightforward reference for inclusive game design",
-    "category": "learning",
+    "category": "accessibility",
     "type": "documentation",
-    "tags": ["accessibility"],
+    "tags": ["accessibility", "game-design", "ui-ux"],
     "pricing": "free"
   },
   {
@@ -1409,7 +1499,7 @@
     "name": "AbleToPlay",
     "url": "https://abletoplay.com/",
     "description": "Discover accessible games and inclusive creators that fit your needs",
-    "category": "learning",
+    "category": "accessibility",
     "type": "platform",
     "tags": ["accessibility"],
     "pricing": "free"
@@ -1419,9 +1509,9 @@
     "name": "Ubisoft Chroma",
     "url": "https://github.com/ubisoft/Chroma",
     "description": "One-stop solution for detecting color blindness-related issues in games.",
-    "category": "tech",
+    "category": "accessibility",
     "type": "tool",
-    "tags": ["open-source", "generator", "accessibility"],
+    "tags": ["open-source", "generator", "accessibility", "color-blindness"],
     "pricing": "free"
   },
   {
@@ -1429,7 +1519,7 @@
     "name": "GameAccess",
     "url": "https://gameaccess.info/",
     "description": "",
-    "category": "learning",
+    "category": "accessibility",
     "type": "library",
     "tags": ["accessibility"],
     "pricing": "free"
@@ -1439,9 +1529,15 @@
     "name": "ColorSym",
     "url": "https://colorsym.com/",
     "description": "A free, open-source way to identify color when color alone isn't enough.",
-    "category": "assets",
+    "category": "accessibility",
     "type": "library",
-    "tags": ["open-source", "icons", "fonts", "accessibility"],
+    "tags": [
+      "open-source",
+      "icons",
+      "fonts",
+      "accessibility",
+      "color-blindness"
+    ],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1450,7 +1546,7 @@
     "name": "Playing Attention",
     "url": "https://www.adhdingames.com/",
     "description": "Helping those working in the Video Games Industry to understand and accommodate ADHD in themselves, their peers, and their employees.",
-    "category": "community",
+    "category": "accessibility",
     "type": "website",
     "tags": ["accessibility"]
   },
@@ -1459,9 +1555,9 @@
     "name": "Tunable Colorblindness Solution",
     "url": "https://github.com/electronicarts/Tunable-Colorblindness-Solution",
     "description": "A tunable colorblindness solution that improves color-shifting and luminosity to address common colorblind issues relating to color differentiation and visibility in colorblind accessibility settings.",
-    "category": "tech",
+    "category": "accessibility",
     "type": "tool",
-    "tags": ["open-source", "accessibility"],
+    "tags": ["open-source", "accessibility", "color-blindness"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1470,9 +1566,9 @@
     "name": "VR Locomotion Vault",
     "url": "https://locomotionvault.github.io/",
     "description": "",
-    "category": "learning",
+    "category": "accessibility",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "vr", "accessibility"],
     "pricing": "free"
   },
   {
@@ -1482,7 +1578,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-jams"],
     "pricing": "free"
   },
   {
@@ -1492,7 +1588,7 @@
     "description": "This post discusses the background and evolution of camera use in 2D games.",
     "category": "learning",
     "type": "post",
-    "tags": ["game-design"],
+    "tags": ["game-design", "2d", "level-design"],
     "pricing": "free"
   },
   {
@@ -1502,7 +1598,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "ui-ux"],
     "pricing": "free"
   },
   {
@@ -1511,7 +1607,7 @@
     "url": "https://www.riotgames.com/en/urf-academy/curriculum-guide",
     "description": "Entry-level course that teaches high school students the fundamental elements of game design using a framework and interactive workshops created by our own game designers.",
     "category": "learning",
-    "type": "documentation",
+    "type": "course",
     "tags": ["game-design", "beginner-friendly"],
     "pricing": "free"
   },
@@ -1541,8 +1637,8 @@
     "url": "https://book.leveldesignbook.com/",
     "description": "Gathers level design knowledge for 3D video games in an approachable, up-to-date, and critical way.",
     "category": "learning",
-    "type": "documentation",
-    "tags": ["game-design"],
+    "type": "book",
+    "tags": ["game-design", "level-design", "3d"],
     "pricing": "free"
   },
   {
@@ -1552,7 +1648,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics"],
     "pricing": "free"
   },
   {
@@ -1562,7 +1658,7 @@
     "description": "This is the wiki version of this doc. This doc covers the fundamental aspects of designing a bullet hell (danmaku) shmup.",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics", "retro"],
     "pricing": "free"
   },
   {
@@ -1572,7 +1668,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics"],
     "pricing": "free"
   },
   {
@@ -1582,7 +1678,7 @@
     "description": "This is my attempt to document three hundred different gameplay concepts of my own creation. ",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics"],
     "pricing": "free"
   },
   {
@@ -1592,7 +1688,7 @@
     "description": "These are taken from both experience and from the writings of others. ",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design", "world-design"],
+    "tags": ["game-design", "world-design", "multiplayer"],
     "pricing": "free"
   },
   {
@@ -1602,7 +1698,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics", "beginner-friendly"],
     "pricing": "free"
   },
   {
@@ -1612,7 +1708,7 @@
     "description": "Game Dev Essentials is a community for developers who care about doing things right.",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design"],
+    "tags": ["game-design", "indie"],
     "pricing": "freemium"
   },
   {
@@ -1621,7 +1717,7 @@
     "url": "https://gamedesignskills.com/",
     "description": "Tthe all-encompassing game design textbook.",
     "category": "learning",
-    "type": "website",
+    "type": "book",
     "tags": ["game-design"],
     "pricing": "freemium"
   },
@@ -1632,7 +1728,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "level-design"],
     "pricing": "free"
   },
   {
@@ -1642,7 +1738,7 @@
     "description": "This is a list of strategies for coming up with more levels for a puzzle game.",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design"],
+    "tags": ["game-design", "level-design"],
     "pricing": "free"
   },
   {
@@ -1652,7 +1748,7 @@
     "description": "Collection of essential materials for Self-taught Level Design accompanied by a 15-page long guide with additional context and tips.",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "level-design"],
     "pricing": "free"
   },
   {
@@ -1662,7 +1758,7 @@
     "description": "The building blocks of play, sorted into categories. Each entry says what the mechanic does and names games that made it famous, with retro examples first wherever one exists.",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "game-mechanics"],
     "pricing": "free"
   },
   {
@@ -1672,7 +1768,7 @@
     "description": "",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "narrative"],
     "pricing": "free"
   },
   {
@@ -1682,7 +1778,7 @@
     "description": "Resources & Guides for small devs and new writers.",
     "category": "learning",
     "type": "library",
-    "tags": ["game-design"],
+    "tags": ["game-design", "narrative"],
     "pricing": "free"
   },
   {
@@ -1692,7 +1788,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "narrative"],
     "pricing": "free"
   },
   {
@@ -1702,7 +1798,7 @@
     "description": "Learn to write characters very different from you sensitively and convincingly.",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design"],
+    "tags": ["game-design", "narrative"],
     "pricing": "freemium"
   },
   {
@@ -1712,7 +1808,7 @@
     "description": "",
     "category": "learning",
     "type": "website",
-    "tags": ["game-design", "beginner-friendly"],
+    "tags": ["game-design", "beginner-friendly", "narrative"],
     "pricing": "free"
   },
   {
@@ -1722,7 +1818,7 @@
     "description": "I wanted to create a centralized database of practical methods for myself and others to use.",
     "category": "learning",
     "type": "documentation",
-    "tags": ["game-design"],
+    "tags": ["game-design", "narrative"],
     "pricing": "free"
   },
   {
@@ -1732,7 +1828,7 @@
     "description": "JavaScript library for developing Game AI.",
     "category": "tech",
     "type": "library",
-    "tags": ["scripts", "3d"],
+    "tags": ["scripts", "3d", "game-ai", "javascript", "webdev"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1741,9 +1837,9 @@
     "name": "Audion",
     "url": "https://chromewebstore.google.com/detail/audion/cmhomipkklckpomafalojobppmmidlgl",
     "description": "Web Audio DevTools Extension (graph visualizer).",
-    "category": "tech",
-    "type": "tool",
-    "tags": ["sounds", "editor"],
+    "category": "audio",
+    "type": "addon",
+    "tags": ["sounds", "editor", "debugging", "webdev"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1754,7 +1850,7 @@
     "description": "Bloat-free graphical user interface library for C++.",
     "category": "tech",
     "type": "library",
-    "tags": ["editor", "ui-ux"],
+    "tags": ["editor", "ui-ux", "open-source"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1763,9 +1859,9 @@
     "name": "FASTBuild",
     "url": "https://www.fastbuild.org/",
     "description": "High performance, open-source build system for Windows, Linux and OS X.",
-    "category": "tech",
+    "category": "backend",
     "type": "tool",
-    "tags": ["open-source"],
+    "tags": ["open-source", "build-system"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1776,7 +1872,7 @@
     "description": "A tiny, secure, URL-friendly, unique string ID generator for JavaScript.",
     "category": "tech",
     "type": "library",
-    "tags": ["scripts"],
+    "tags": ["scripts", "webdev", "javascript"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1785,9 +1881,16 @@
     "name": "Trystero",
     "url": "https://trystero.dev/",
     "description": "Trystero turns any static site into a live multiplayer app.",
-    "category": "tech",
+    "category": "backend",
     "type": "library",
-    "tags": ["scripts", "indie"],
+    "tags": [
+      "scripts",
+      "indie",
+      "networking",
+      "multiplayer",
+      "webdev",
+      "javascript"
+    ],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1796,9 +1899,9 @@
     "name": "Dexie.js",
     "url": "https://dexie.org/",
     "description": "",
-    "category": "tech",
+    "category": "backend",
     "type": "library",
-    "tags": ["scripts", "open-source"],
+    "tags": ["scripts", "open-source", "database", "webdev", "javascript"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1809,7 +1912,7 @@
     "description": "",
     "category": "tech",
     "type": "tool",
-    "tags": ["editor"],
+    "tags": ["editor", "debugging", "profiling"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1820,7 +1923,7 @@
     "description": "A library for debugging shaders.",
     "category": "tech",
     "type": "library",
-    "tags": ["open-source", "3d"],
+    "tags": ["open-source", "3d", "shaders", "debugging"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1840,9 +1943,17 @@
     "name": "SpaceTimeDB",
     "url": "https://spacetimedb.com/",
     "description": "",
-    "category": "tech",
-    "type": "platform",
-    "tags": ["scripts", "indie", "open-source"],
+    "category": "backend",
+    "type": "service",
+    "tags": [
+      "scripts",
+      "indie",
+      "open-source",
+      "backend",
+      "database",
+      "multiplayer",
+      "networking"
+    ],
     "pricing": "freemium",
     "commercialUse": "varies"
   },
@@ -1851,9 +1962,9 @@
     "name": "Hazel Networking",
     "url": "https://github.com/willardf/Hazel-Networking",
     "description": "A low-level networking library for C# providing connection-oriented, message based communication via UDP and RUDP.",
-    "category": "tech",
+    "category": "backend",
     "type": "library",
-    "tags": ["open-source", "scripts"],
+    "tags": ["open-source", "scripts", "networking", "multiplayer"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1864,7 +1975,7 @@
     "description": "",
     "category": "tech",
     "type": "platform",
-    "tags": ["3d"],
+    "tags": ["3d", "sounds"],
     "pricing": "free",
     "commercialUse": "varies"
   },
@@ -1917,9 +2028,9 @@
     "name": "Pragma",
     "url": "https://pragma.gg/engine",
     "description": "The world's most comprehensive and extensible backend game engine.",
-    "category": "tech",
+    "category": "backend",
     "type": "engine",
-    "tags": ["scripts", "indie"],
+    "tags": ["scripts", "indie", "multiplayer", "networking"],
     "pricing": "paid",
     "commercialUse": "varies"
   },
@@ -1929,7 +2040,7 @@
     "url": "https://ahwoo.com/brutal",
     "description": "A free, open source C# framework for making games, or your own game engine.",
     "category": "tech",
-    "type": "tool",
+    "type": "framework",
     "tags": ["open-source", "3d"],
     "pricing": "free",
     "commercialUse": "limited"
@@ -1939,9 +2050,9 @@
     "name": "Firecracker",
     "url": "https://github.com/firecracker-microvm/firecracker",
     "description": "Secure and fast microVMs for serverless computing.",
-    "category": "tech",
+    "category": "backend",
     "type": "tool",
-    "tags": ["open-source"],
+    "tags": ["open-source", "backend"],
     "pricing": "free",
     "commercialUse": "yes"
   },
@@ -1950,9 +2061,9 @@
     "name": "Metaplay",
     "url": "https://www.metaplay.io/",
     "description": "",
-    "category": "tech",
-    "type": "platform",
-    "tags": ["scripts", "indie"],
+    "category": "backend",
+    "type": "service",
+    "tags": ["scripts", "indie", "backend", "multiplayer", "networking"],
     "pricing": "paid",
     "commercialUse": "varies"
   },
@@ -1972,9 +2083,9 @@
     "name": "GBaaS.dev",
     "url": "https://gbaas.dev/compare",
     "description": "Side-by-side feature comparison of Game Backend as a Service platforms.",
-    "category": "tech",
+    "category": "backend",
     "type": "website",
-    "tags": [],
+    "tags": ["backend", "multiplayer", "networking"],
     "pricing": "free"
   },
   {
@@ -2028,7 +2139,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["beginner-friendly"],
+    "tags": ["beginner-friendly", "version-control"],
     "pricing": "free"
   },
   {
@@ -2037,7 +2148,7 @@
     "url": "https://gameprogrammingpatterns.com/",
     "description": "",
     "category": "learning",
-    "type": "documentation",
+    "type": "book",
     "tags": ["game-design", "scripts"],
     "pricing": "free"
   },
@@ -2057,8 +2168,8 @@
     "url": "https://gamemath.com/",
     "description": "It is designed to teach you how to describe objects and their positions, orientations, and trajectories in 3D using mathematics.",
     "category": "learning",
-    "type": "documentation",
-    "tags": ["3d","math"],
+    "type": "book",
+    "tags": ["3d", "math"],
     "pricing": "free"
   },
   {
@@ -2067,8 +2178,8 @@
     "url": "https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF",
     "description": "",
     "category": "learning",
-    "type": "website",
-    "tags": ["beginner-friendly"],
+    "type": "playlist",
+    "tags": ["beginner-friendly", "math"],
     "pricing": "free"
   },
   {
@@ -2077,8 +2188,8 @@
     "url": "https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": [],
+    "type": "playlist",
+    "tags": ["math"],
     "pricing": "free"
   },
   {
@@ -2087,8 +2198,8 @@
     "url": "https://www.youtube.com/watch?v=eRVRioN4GwA",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": [],
+    "type": "talk",
+    "tags": ["math"],
     "pricing": "free"
   },
   {
@@ -2097,8 +2208,8 @@
     "url": "https://www.youtube.com/watch?v=en2QcehKJd8",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "talk",
+    "tags": ["3d", "math"],
     "pricing": "free"
   },
   {
@@ -2107,8 +2218,8 @@
     "url": "https://www.youtube.com/watch?v=6OkhjWUIUf0",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["game-design"],
+    "type": "talk",
+    "tags": ["game-design", "math", "physics"],
     "pricing": "free"
   },
   {
@@ -2117,8 +2228,8 @@
     "url": "https://www.youtube.com/watch?v=hG9SzQxaCm8",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["game-design"],
+    "type": "talk",
+    "tags": ["game-design", "math", "physics"],
     "pricing": "free"
   },
   {
@@ -2127,8 +2238,8 @@
     "url": "https://www.pcgbook.com/",
     "description": "A textbook and an overview of current research.",
     "category": "learning",
-    "type": "documentation",
-    "tags": ["game-design"],
+    "type": "book",
+    "tags": ["game-design", "procedural"],
     "pricing": "free"
   },
   {
@@ -2136,9 +2247,9 @@
     "name": "Game Networking Resources",
     "url": "https://github.com/ThusSpokeNomad/GameNetworkingResources",
     "description": "",
-    "category": "learning",
+    "category": "backend",
     "type": "library",
-    "tags": ["scripts", "open-source"],
+    "tags": ["scripts", "open-source", "networking", "multiplayer"],
     "pricing": "free"
   },
   {
@@ -2146,9 +2257,9 @@
     "name": "GameCI",
     "url": "https://game.ci/",
     "description": "",
-    "category": "tech",
+    "category": "backend",
     "type": "tool",
-    "tags": ["open-source"],
+    "tags": ["open-source", "build-system"],
     "pricing": "free"
   },
   {
@@ -2167,7 +2278,7 @@
     "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh",
     "description": "This course picks up where CS50x leaves off, focusing on the development of 2D and 3D interactive games.",
     "category": "learning",
-    "type": "youtube",
+    "type": "playlist",
     "tags": ["2d", "3d", "beginner-friendly"],
     "pricing": "free"
   },
@@ -2177,8 +2288,8 @@
     "url": "https://advances.realtimerendering.com/",
     "description": "Welcome to the home of the well-established series of SIGGRAPH courses, covering late-breaking work and advances in real-time computer graphics for games!",
     "category": "learning",
-    "type": "library",
-    "tags": ["3d"],
+    "type": "conference",
+    "tags": ["3d", "rendering", "shaders"],
     "pricing": "free"
   },
   {
@@ -2187,19 +2298,18 @@
     "url": "https://enginearchitecture.org/",
     "description": "",
     "category": "learning",
-    "type": "website",
-    "tags": ["3d"],
+    "type": "conference",
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   },
-
   {
     "id": "glitch-broke-links-cel-shading",
     "name": "The Glitch that Broke Link's Cel Shading",
     "url": "https://www.youtube.com/watch?v=By7qcgaqGI4",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "talk",
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   },
   {
@@ -2208,7 +2318,7 @@
     "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo",
     "description": "",
     "category": "learning",
-    "type": "youtube",
+    "type": "course",
     "tags": ["beginner-friendly"],
     "pricing": "free"
   },
@@ -2218,8 +2328,8 @@
     "url": "https://www.youtube.com/watch?v=MJUJ4wbFm_A",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["beginner-friendly"],
+    "type": "talk",
+    "tags": ["beginner-friendly", "version-control"],
     "pricing": "free"
   },
   {
@@ -2229,7 +2339,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["3d"],
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   },
   {
@@ -2239,7 +2349,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["scripts"],
+    "tags": ["scripts", "profiling", "javascript"],
     "pricing": "free"
   },
   {
@@ -2249,7 +2359,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["scripts"],
+    "tags": ["scripts", "profiling", "javascript"],
     "pricing": "free"
   },
   {
@@ -2268,8 +2378,8 @@
     "url": "https://www.youtube.com/@GraphicsProgrammingConference",
     "description": "The Graphics Programming Conference is an annual conference that focuses on real-time and interactive graphics programming.",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "channel",
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   },
   {
@@ -2279,7 +2389,7 @@
     "description": "",
     "category": "learning",
     "type": "author",
-    "tags": ["scripts", "3d"],
+    "tags": ["scripts", "3d", "rendering"],
     "pricing": "free"
   },
   {
@@ -2289,7 +2399,7 @@
     "description": "",
     "category": "learning",
     "type": "website",
-    "tags": ["beginner-friendly", "game-design"],
+    "tags": ["beginner-friendly", "game-design", "game-jams"],
     "pricing": "free"
   },
   {
@@ -2298,8 +2408,8 @@
     "url": "https://www.youtube.com/@bencloward",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "channel",
+    "tags": ["3d", "rendering", "shaders"],
     "pricing": "free"
   },
   {
@@ -2318,7 +2428,7 @@
     "url": "https://youtu.be/gmuTjeQUbTM",
     "description": "",
     "category": "learning",
-    "type": "youtube",
+    "type": "course",
     "tags": ["beginner-friendly"],
     "pricing": "free"
   },
@@ -2328,8 +2438,8 @@
     "url": "https://www.gameaipro.com/",
     "description": "All book chapters are free to download.",
     "category": "learning",
-    "type": "library",
-    "tags": ["game-design", "scripts"],
+    "type": "book",
+    "tags": ["game-design", "scripts", "game-ai"],
     "pricing": "free"
   },
   {
@@ -2338,7 +2448,7 @@
     "url": "https://www.youtube.com/watch?v=JxI3Eu5DPwE",
     "description": "",
     "category": "learning",
-    "type": "youtube",
+    "type": "talk",
     "tags": ["game-design", "scripts"],
     "pricing": "free"
   },
@@ -2357,9 +2467,9 @@
     "name": "systemdesign.one",
     "url": "https://systemdesign.one/",
     "description": "",
-    "category": "learning",
+    "category": "backend",
     "type": "website",
-    "tags": ["scripts"],
+    "tags": ["scripts", "backend"],
     "pricing": "free"
   },
   {
@@ -2367,9 +2477,9 @@
     "name": "Distributed Systems, 4th Edition",
     "url": "https://www.distributed-systems.net/index.php/books/ds4/",
     "description": "",
-    "category": "learning",
-    "type": "documentation",
-    "tags": ["scripts"],
+    "category": "backend",
+    "type": "book",
+    "tags": ["scripts", "backend", "networking"],
     "pricing": "free"
   },
   {
@@ -2389,7 +2499,7 @@
     "description": "",
     "category": "learning",
     "type": "documentation",
-    "tags": ["3d", "beginner-friendly"],
+    "tags": ["3d", "beginner-friendly", "rendering"],
     "pricing": "free"
   },
   {
@@ -2397,9 +2507,9 @@
     "name": "YeSQL — Practical PostgreSQL Lessons",
     "url": "https://tapoueh.org/blog/2026/08/introducing-yesql-practical-postgresql-one-concept-at-a-time/",
     "description": "",
-    "category": "learning",
+    "category": "backend",
     "type": "documentation",
-    "tags": ["scripts", "beginner-friendly"],
+    "tags": ["scripts", "beginner-friendly", "database"],
     "pricing": "free"
   },
   {
@@ -2408,8 +2518,8 @@
     "url": "https://www.youtube.com/playlist?list=PLplnkTzzqsZTfYh4UbhLGpI5kGd5oW_Hh",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "playlist",
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   },
   {
@@ -2418,9 +2528,8 @@
     "url": "https://www.youtube.com/@armgamedevelopers",
     "description": "",
     "category": "learning",
-    "type": "youtube",
-    "tags": ["3d"],
+    "type": "channel",
+    "tags": ["3d", "rendering"],
     "pricing": "free"
   }
-
 ]

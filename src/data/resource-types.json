@@ -11,5 +11,13 @@
   { "id": "asset", "name": "Asset" },
   { "id": "addon", "name": "Addon" },
   { "id": "subreddit", "name": "Subreddit" },
-  { "id": "post", "name": "Post" }
+  { "id": "post", "name": "Post" },
+  { "id": "course", "name": "Course" },
+  { "id": "book", "name": "Book" },
+  { "id": "playlist", "name": "Playlist" },
+  { "id": "channel", "name": "Channel" },
+  { "id": "talk", "name": "Talk" },
+  { "id": "conference", "name": "Conference" },
+  { "id": "framework", "name": "Framework" },
+  { "id": "service", "name": "Service" }
 ]
